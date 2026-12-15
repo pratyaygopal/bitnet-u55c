@@ -1,5 +1,7 @@
 # BitNet RTL for Alveo U55C
 
+The timing-closure branch targets the U55C scalable kernel clock at 200 MHz. The image and timing figures below are the previous build while the new hardware link runs.
+
 [Download the U55C hardware image](https://raw.githubusercontent.com/pratyaygopal/bitnet-u55c/main/artifacts/u55c/bitnet.xclbin). This is a Vitis 2025.1 hardware build of the RC7 inference core for `microsoft/bitnet-b1.58-2B-4T`. It implements all 30 decoder layers, KV-cache control, BF16 arithmetic, radix-3 ternary projections, the vocabulary head, argmax and generation scheduling. Physical U55C loading and inference testing are pending.
 
 | Image property | Verified value |

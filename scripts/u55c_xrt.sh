@@ -43,4 +43,7 @@ v++ -l -t hw --platform "$platform" --config "$root/boards/u55c/xrt.cfg" \
     --user_ip_repo_paths "$work/iprepo/ipdefs/other_ipdefs" \
     -o bitnet.xclbin "$xo" 2>&1 | tee link.log
 xclbinutil --info --input bitnet.xclbin > xclbin-info.log
+python3 "$root/tools/check_u55c_timing.py" \
+    _x/reports/link/imp/impl_1_hw_bb_locked_timing_summary_routed.rpt \
+    xclbin-info.log "$root/boards/u55c/xrt.cfg"
 sha256sum bitnet.xclbin | tee bitnet.xclbin.sha256
