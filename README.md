@@ -1,8 +1,6 @@
 # BitNet RTL for Alveo U55C
 
-The timing-closure branch targets the U55C scalable kernel clock at 200 MHz. The image and timing figures below are the previous build while the new hardware link runs.
-
-[Download the U55C hardware image](https://raw.githubusercontent.com/pratyaygopal/bitnet-u55c/main/artifacts/u55c/bitnet.xclbin). This is a Vitis 2025.1 hardware build of the RC7 inference core for `microsoft/bitnet-b1.58-2B-4T`. It implements all 30 decoder layers, KV-cache control, BF16 arithmetic, radix-3 ternary projections, the vocabulary head, argmax and generation scheduling. Physical U55C loading and inference testing are pending.
+[Download the U55C hardware image](https://raw.githubusercontent.com/pratyaygopal/bitnet-u55c/timing-closure-200mhz/artifacts/u55c/bitnet.xclbin). This is a Vitis 2025.1 hardware build of the RC7 inference core for `microsoft/bitnet-b1.58-2B-4T`. It implements all 30 decoder layers, KV-cache control, BF16 arithmetic, radix-3 ternary projections, the vocabulary head, argmax and generation scheduling. Physical U55C loading and inference testing are pending.
 
 | Image property | Verified value |
 | --- | --- |
@@ -10,16 +8,26 @@ The timing-closure branch targets the U55C scalable kernel clock at 200 MHz. The
 | Kernel and compute unit | `bitnet_xrt` and `bitnet_xrt_1` |
 | Host interface | User-managed, 64 KiB AXI-Lite register space at CU base `0x800000` |
 | Memory | Four 128-bit AXI masters, each connected to `HBM[0:3]` |
-| File size | 50,649,032 bytes |
-| SHA-256 | `0ac902ad3a9ef4032eacf2aabac8aa5d563c922cf6d8704f037a4ce65d4fedd9` |
+| File size | 50,456,471 bytes |
+| SHA-256 | `a52ef3ccb94a89d73b4a7000322f9e21c112231117739eb6d7a957398bb82a61` |
 
 Verify the downloaded image from the repository root with `(cd artifacts/u55c && sha256sum -c bitnet.xclbin.sha256)`. XRT's inspection utility also reports the installed shell interface the image expects. [Image metadata](artifacts/u55c/reports/xclbin-info.log)
 
-The original image is also on EWS at `~/fpga_bitnet_u55c/build/u55c-release.w8FNYu/hw-link-retry/bitnet.xclbin`.
+The timing-closed image is on EWS at `/home/pratyay2/fpga_bitnet_u55c/build/timing-200MHz-5ns.2b53nz/bitnet.xclbin`.
 
 ## Routed timing and clocks
 
-The link used the supplied 200 MHz configuration. Vitis applied the platform's 300 MHz constraint to the clock driving this kernel. At 300 MHz, routed setup WNS was **−0.124 ns** and TNS was **−103.322 ns** across 1,995 failing endpoints. Routed hold WHS was **+0.008 ns**, with zero failing endpoints. Vitis auto-scaled the clock to **289.2 MHz** and recorded **289 MHz** in the image's `DATA_CLK` entry. These figures come from implementation and binary inspection. [Clock configuration](boards/u55c/xrt.cfg) · [Routed timing report](artifacts/u55c/reports/impl_1_hw_bb_locked_timing_summary_routed.rpt) · [Routed utilization](artifacts/u55c/reports/impl_1_full_util_routed.rpt)
+Vivado routed the kernel clock at **200 MHz** (5.000 ns). The finished image reports **200 MHz** for `DATA_CLK` and for both the requested and achieved frequency of `ulp_ucs_aclk_kernel_00`. [Image metadata](artifacts/u55c/reports/xclbin-info.log)
+
+| Post-route check | Worst slack | Total negative slack | Failing / analyzed endpoints |
+| --- | ---: | ---: | ---: |
+| Setup | +0.003 ns | 0.000 ns | 0 / 787,075 |
+| Hold | +0.009 ns | 0.000 ns | 0 / 785,142 |
+| Pulse width | 0.000 ns | 0.000 ns | 0 / 282,191 |
+
+Within the kernel clock domain, setup slack was **+0.258 ns** and hold slack was **+0.010 ns**. The table includes the platform shell. [Routed timing](artifacts/u55c/reports/impl_1_hw_bb_locked_timing_summary_routed.rpt) · [Routed utilization](artifacts/u55c/reports/impl_1_full_util_routed.rpt)
+
+The link requests 200 MHz on scalable clock 0. A Vivado pre-optimization hook applies the 5 ns constraint at the clock generator’s output using the shell’s 100 MHz reference. The build script checks the final routed report against the clocks reported by the packaged image. [Link configuration](boards/u55c/xrt.cfg) · [Clock constraint](scripts/u55c_kernel_clock.tcl) · [Timing check](tools/check_u55c_timing.py)
 
 ## Rebuild on EWS
 
@@ -48,7 +56,7 @@ To reproduce the link with the exact kernel object used for the published image,
 scripts/u55c_xrt.sh link artifacts/u55c/bitnet_xrt.xo
 ```
 
-To regenerate the wrapper and kernel object from RTL and link them into a new image, run `scripts/u55c_xrt.sh image`. Use `scripts/u55c_xrt.sh xo` for packaging alone. Each invocation prints its own build directory under `build/u55c_xrt/`. Hardware links write `bitnet.xclbin`, its checksum, the link log, and the output from `xclbinutil --info` there. The recorded EWS hardware link took 3 h 15 min. Rebuilds can have different metadata and hashes.
+To regenerate the wrapper and kernel object from RTL and link them into a new image, run `scripts/u55c_xrt.sh image`. Use `scripts/u55c_xrt.sh xo` for packaging alone. Each invocation prints its own build directory under `build/u55c_xrt/`. Hardware links write `bitnet.xclbin`, its checksum, the link log, and the output from `xclbinutil --info` there. The recorded EWS hardware link took 2h 2m 20s. Rebuilds can have different metadata and hashes.
 
 The original kernel package omitted the AXI-Lite slave from `kernel.xml` and contained two overlapping control address blocks. The packaging repair retains one register block and declares the slave explicitly. All 67 packaged RTL and initialization source files match the initial package byte-for-byte. The link gives precedence to the clock-adapter definitions under `iprepo/ipdefs/other_ipdefs` in AMD's own hardware platform archive. [Original kernel object](artifacts/u55c/bitnet_xrt.original.xo) · [Linked kernel object](artifacts/u55c/bitnet_xrt.xo) · [EWS build evidence](artifacts/u55c/reports)
 
@@ -115,9 +123,9 @@ with CPU PyTorch 2.8.0; it does not execute arbitrary Hugging Face model code.
 
 Logs and source-hashed receipts are under `build/u55c_verification/`; the numerical
 layer's detailed receipt is under `build/layer_control_dma_sim-group2-mvm4-shared-u55c/`.
-Synthesis outputs are under `build/u55c_synth/`. A synthesis pass does not imply
-timing closure. The 200 MHz constraint is a target, not a measured operating rate.
-See [validation evidence](docs/U55C_VALIDATION.md) for the runs actually completed.
+Synthesis outputs are under `build/u55c_synth/`. The simulation and out-of-context synthesis results are recorded in the
+[validation report](docs/U55C_VALIDATION.md). The linked hardware image has its
+own [post-route timing results](#routed-timing-and-clocks).
 
 ## Interface and memory contract
 
