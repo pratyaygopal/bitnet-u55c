@@ -40,6 +40,7 @@ if [[ "$mode" == xo ]]; then exit 0; fi
 platforminfo -p "$platform" > platforminfo.log
 unzip -q "$(dirname "$platform")/hw/hw.xsa" 'iprepo/ipdefs/other_ipdefs/*'
 v++ -l -t hw --platform "$platform" --config "$root/boards/u55c/xrt.cfg" \
+    --vivado.prop "run.impl_1.STEPS.OPT_DESIGN.TCL.PRE=$root/scripts/u55c_kernel_clock.tcl" \
     --user_ip_repo_paths "$work/iprepo/ipdefs/other_ipdefs" \
     -o bitnet.xclbin "$xo" 2>&1 | tee link.log
 xclbinutil --info --input bitnet.xclbin > xclbin-info.log

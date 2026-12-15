@@ -34,6 +34,12 @@ def check(report, image_info, cfg):
         image_info)
     if not data_clock or float(data_clock[1]) != mhz:
         raise ValueError(f"xclbin DATA_CLK does not match {mhz} MHz")
+    system_clock = re.search(
+        r"Name:\s+ulp_ucs_aclk_kernel_00\s+Type:\s+SCALABLE\s+"
+        r"Default Freq:\s+[\d.]+ MHz\s+Requested Freq:\s+([\d.]+) MHz\s+"
+        r"Achieved Freq:\s+([\d.]+) MHz", image_info)
+    if not system_clock or any(float(freq) != mhz for freq in system_clock.groups()):
+        raise ValueError(f"xclbin requested and achieved kernel clocks must both be {mhz} MHz")
     return f"{mhz} MHz: routed setup WNS {fields[0]} ns, hold WHS {fields[4]} ns, zero failing endpoints"
 
 
