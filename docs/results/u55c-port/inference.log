@@ -1,0 +1,34 @@
+LOAD: full checkpoint image into shared HBM model
+MATCH: full-model layer=0 BF16=2560 cycles=441701
+MATCH: full-model layer=1 BF16=2560 cycles=879020
+MATCH: full-model layer=2 BF16=2560 cycles=1317577
+MATCH: full-model layer=3 BF16=2560 cycles=1755553
+MATCH: full-model layer=4 BF16=2560 cycles=2193902
+MATCH: full-model layer=5 BF16=2560 cycles=2632365
+MATCH: full-model layer=6 BF16=2560 cycles=3069980
+MATCH: full-model layer=7 BF16=2560 cycles=3507433
+MATCH: full-model layer=8 BF16=2560 cycles=3945401
+MATCH: full-model layer=9 BF16=2560 cycles=4383249
+MATCH: full-model layer=10 BF16=2560 cycles=4821252
+MATCH: full-model layer=11 BF16=2560 cycles=5258632
+MATCH: full-model layer=12 BF16=2560 cycles=5696707
+MATCH: full-model layer=13 BF16=2560 cycles=6133856
+MATCH: full-model layer=14 BF16=2560 cycles=6571744
+MATCH: full-model layer=15 BF16=2560 cycles=7010309
+MATCH: full-model layer=16 BF16=2560 cycles=7448740
+MATCH: full-model layer=17 BF16=2560 cycles=7886541
+MATCH: full-model layer=18 BF16=2560 cycles=8324141
+MATCH: full-model layer=19 BF16=2560 cycles=8762192
+MATCH: full-model layer=20 BF16=2560 cycles=9199921
+MATCH: full-model layer=21 BF16=2560 cycles=9637278
+MATCH: full-model layer=22 BF16=2560 cycles=10075860
+MATCH: full-model layer=23 BF16=2560 cycles=10513326
+MATCH: full-model layer=24 BF16=2560 cycles=10951970
+MATCH: full-model layer=25 BF16=2560 cycles=11390517
+MATCH: full-model layer=26 BF16=2560 cycles=11828014
+MATCH: full-model layer=27 BF16=2560 cycles=12265286
+MATCH: full-model layer=28 BF16=2560 cycles=12703359
+MATCH: full-model layer=29 BF16=2560 cycles=13141449
+MATCH: full-model final norm BF16=2560 cycles=13149246
+PASS: full BitNet inference, 30 RTL layers, 76800 layer BF16 values, 2560 final norm values, 38400 KV values, 128256-row head, token=11 cycles=28076932
+- /home/poiku/fpga_bitnet_u55c/tests/u55c_inference_body.svh:107: Verilog $finish

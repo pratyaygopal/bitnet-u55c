@@ -1,0 +1,9 @@
+...................sss....................................Model ready: full validation, 0.000 s
+...Model ready: full validation, 0.000 s
+..Model ready: full validation, 0.000 s
+.Model ready: resident reuse, 0.000 s
+...............................................
+----------------------------------------------------------------------
+Ran 111 tests in 11.365s
+
+OK (skipped=3)

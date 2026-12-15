@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "upstream_commit": "d50e33560a4e563f26703d498719b49a73a49f45",
+  "scope": "Simulation and U55C OOC synthesis; no physical card or timing closure",
+  "checkpoint_sha256": "b4a541846a41a2a9d8276813fde730b903822b7109e477ba165b24a971d317bb",
+  "artifacts": {
+    "address_map.log": "f8446f41d896221133b97e907ee1a4db639cee7366f9ae68ed8a146f9755330e",
+    "control.json": "ddacab9a68a915956a5fb308c5a3a8d09f506fc5435b162be65005c74a186381",
+    "control.log": "820495096aa179132284c9e919b9f7d66804e6915f5341beb5c1395f97206aa0",
+    "cpu_reference.json": "2d0916faa6ecd0e85a1314c8d59c59191d6d7c514ec609f86d89eff1b547c1ea",
+    "decoder.json": "89bebb5334e02cac42736aea5e2735bcb8b978dcde6a56c61531fcdfd1a3c8b9",
+    "decoder_layer.json": "74f29097c6217bcdcf9742fe820dde435c7644bdb52d752891e67d4ab6b881e2",
+    "drc_synth.rpt": "0182f59b9ff967fa943949e925fc75bb688fdda5a02666fa0e38dc3de614c586",
+    "generation.json": "f7971b8fc13709987d878e0f02d53db81a619775a97c630180e7279a16bfcde2",
+    "inference.json": "5f84f6e8bfe653cc61c387cb0bd686636260d1a639728a0b9ab62657348609ec",
+    "inference.log": "3df907a818eff64648d608f3e7ab413dcf4d58e72eaac8981823b5f5255fc065",
+    "layer.json": "560454ca51caf83a3555631de5032081e1892b6b992c4abe1e3436a54bb5bd1e",
+    "layer.log": "dc7a654acce23921471432846e613fccc32b8cbc24ac83349921bfcd57b6c702",
+    "model_verification.json": "b57ce4d346355a8a19a3c7762c8243a86d70092d538e30de5f7262f1bb59d0bd",
+    "projection_reference.json": "a3adf258dd827fb5ad9b0746ca162720c1498778323f6dd62efbc906db13b555",
+    "quant_funcsim.v": "5f36642eade6e3d7a3919f165dc917843c8ef6e2c9c41fe8d91db262e2f3ed86",
+    "quantizer_netlist.json": "99ac7997da746b9e1e37655f3ea4df5a737667878346a7c8bc0ca91c28c93b26",
+    "quantizer_netlist.log": "3dee88883a4571801edd4c4699867da1bfaa07fcdd165e689c946ea43506232b",
+    "radix3.json": "3824bc6f7c588de3bbd77bb71d12916b4e2220cdb4956dbadb27df104650676c",
+    "radix3.log": "c47f1fd5f5bc23b1e5d36484e2a376db75cdee1ccd1ef7c42acc1468a9272554",
+    "source_integrity.log": "8fc42bbf3ab646a5d601ce69a5738a82674f127f5e7a3bf650b75cc0405e2623",
+    "synthesis.json": "63de45cb7181dc9c37599cd04083cc08197b3b3ee583724023c196f7a276d3ca",
+    "synthesis_inputs.sha256": "329e01e36b92a7f45a3f08d0298bfa640c2b3359e0ec04f490e5243dd5e2052c",
+    "timing_synth.rpt": "171693cc82b0c75421c4874ea9cb1ff59aad3d96166a160529dfd73d4a9ff055",
+    "utilization.rpt": "e1fa3a1b7fd1896c157a4e7f7af94670b120526385c54bb6abf42b3c9c71e0ad"
+  }
+}

@@ -1,0 +1,18 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Thu Dec  3 00:01:37 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/address_sim/xsim_script.tcl
+# xsim {address_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS: 10012 U55C address translations
+$finish called at time : 10012 ns : File "/home/poiku/fpga_bitnet_u55c/tests/u55c_address_map_tb.sv" Line 27
+exit
+INFO: xsimkernel Simulation Memory Usage: 142232 KB (Peak: 207768 KB), Simulation CPU Usage: 620 ms
+INFO: [Common 17-206] Exiting xsim at Thu Dec  3 00:01:39 2026...

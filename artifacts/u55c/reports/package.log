@@ -1,0 +1,172 @@
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Mon Dec 14 16:47:32 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /home/pratyay2/fpga_bitnet_u55c/build/u55c-release.w8FNYu/src/scripts/u55c_xo.tcl
+# set root [file normalize [file join [file dirname [info script]] ..]]
+# set work [pwd]
+# set ip [file join $work packaged]
+# source [file join $root boards u55c sources.tcl]
+## set U55C_SOURCES {
+##     bitnet_board_pkg.sv
+##     bitnet_model_pkg.sv
+##     bitnet_float_pkg.sv
+##     bf16_mul.sv
+##     bf16_projection_scale.sv
+##     bf16_quant_params.sv
+##     bf16_quant_element.sv
+##     bf16_quantizer.sv
+##     quantized_activation_fanout.sv
+##     bf16_shared_quantizer.sv
+##     quant_scale.mem
+##     quant_coeff.mem
+##     quant_coeff_floor.mem
+##     quant_coeff_main.mem
+##     ternary_dot.sv
+##     ternary_matvec.sv
+##     axi_read_stream.sv
+##     axi_write_stream.sv
+##     ddr_test_engine.sv
+##     radix3_decode.sv
+##     radix3_matvec.sv
+##     matvec_dma.sv
+##     matvec_partition_controller.sv
+##     matvec_parallel_dma.sv
+##     bitnet_fp32_pkg.sv
+##     fp32_divide.sv
+##     fp32_sqrt.sv
+##     fp32_cascade_sum.sv
+##     bf16_vector_core.sv
+##     bitnet_rope_pkg.sv
+##     rope_coefficients.sv
+##     bf16_rope_pair.sv
+##     rope_head_engine.sv
+##     rope_frequency.mem
+##     rope_atan.mem
+##     vector_dma.sv
+##     fp32_fma.sv
+##     fp32_exp_negative.sv
+##     bf16_attention_score.sv
+##     attention_qk_engine.sv
+##     softmax_row_engine.sv
+##     attention_probability_engine.sv
+##     attention_weighted_v.sv
+##     attention_head_engine.sv
+##     attention_dma.sv
+##     attention_group_qk.sv
+##     attention_group_v.sv
+##     attention_group_head.sv
+##     attention_group_dma.sv
+##     bitnet_layer_pkg.sv
+##     kv_cache_controller.sv
+##     multihead_attention_controller.sv
+##     layer_controller.sv
+##     embedding_controller.sv
+##     decoder_controller.sv
+##     decoder_engine.sv
+##     lm_head_round.sv
+##     lm_head_dot.sv
+##     lm_head_stream_dot.sv
+##     lm_head_engine.sv
+##     lm_head_dma.sv
+##     lm_head_partition_controller.sv
+##     lm_head_parallel_dma.sv
+##     generation_controller.sv
+##     axi_bandwidth_monitor.sv
+##     bitnet_control.sv
+##     u55c_address_map.sv
+##     bitnet_u55c.sv
+## }
+# create_project xo_project [file join $work project] -part xcu55c-fsvh2892-2L-e
+# foreach src $U55C_SOURCES {
+#     add_files -norecurse [file join $root rtl $src]
+# }
+CRITICAL WARNING: [Vivado 12-3645] Please note that adding or importing multiple files, one at a time, can be performance intensive.  Both add_files and import_files commands accept multiple files as input, and passing a collection of multiple files to a single add_files or import_files commands can offer significant performance improvement.
+# add_files -norecurse [file join $work bitnet_xrt.v]
+# set_property top bitnet_xrt [current_fileset]
+# update_compile_order -fileset sources_1
+# ipx::package_project -root_dir /home/pratyay2/fpga_bitnet_u55c/build/u55c-release.w8FNYu/package.lx4J2J/packaged -vendor bitnet.local -library rtl -taxonomy /KernelIP -import_files -set_current true
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/home/pratyay2/fpga_bitnet_u55c/build/u55c-release.w8FNYu/src/rtl/bf16_attention_score.sv'.
+WARNING: [IP_Flow 19-3833] Unreferenced file from the top module is not packaged: '/home/pratyay2/fpga_bitnet_u55c/build/u55c-release.w8FNYu/src/rtl/lm_head_dot.sv'.
+INFO: [IP_Flow 19-5654] Module 'bitnet_xrt' uses SystemVerilog sources with a Verilog top file. These SystemVerilog files will not be analysed by the packager.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/software/xilinx-2025.1/2025.1/Vivado/data/ip'.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'm_axi_attn' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'm_axi_main' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'm_axi_mvm' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'm_axi_vec' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 's_axi_control' of definition 'xilinx.com:interface:aximm:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'ap_rst_n' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'ap_clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'interrupt' of definition 'xilinx.com:signal:interrupt:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'ap_rst_n': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'interrupt': Added interface parameter 'SENSITIVITY' with value 'LEVEL_HIGH'.
+INFO: [IP_Flow 19-4728] Bus Interface 'ap_clk': Added interface parameter 'ASSOCIATED_RESET' with value 'ap_rst_n'.
+WARNING: [IP_Flow 19-11888] Component Definition 'bitnet.local:rtl:bitnet_xrt:1.0 (bitnet_xrt_v1_0)': IP description "bitnet_xrt_v1_0" is not meaningful: same as name or display name
+WARNING: [IP_Flow 19-3158] Bus Interface 'm_axi_attn': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-3158] Bus Interface 'm_axi_main': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-3158] Bus Interface 'm_axi_mvm': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-3158] Bus Interface 'm_axi_vec': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-3158] Bus Interface 's_axi_control': FREQ_HZ bus parameter missing from AXI interface when interface is not associated to a clock.
+WARNING: [IP_Flow 19-5661] Bus Interface 'ap_clk' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'ap_clk' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+ipx::package_project: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1923.113 ; gain = 16.008 ; free physical = 9878 ; free virtual = 25326
+# set core [ipx::current_core]
+# set_property sdx_kernel true $core
+# set_property sdx_kernel_type rtl $core
+# set_property ipi_drc {ignore_freq_hz true} $core
+# set_property vitis_drc {ctrl_protocol user_managed} $core
+# foreach bus {s_axi_control m_axi_main m_axi_mvm m_axi_vec m_axi_attn} {
+#     if {[llength [ipx::get_bus_interfaces $bus -of_objects $core]] != 1} {
+#         error "Missing AXI interface $bus"
+#     }
+#     ipx::associate_bus_interfaces -busif $bus -clock ap_clk $core
+# }
+INFO: [IP_Flow 19-4728] Bus Interface 'ap_clk': Added interface parameter 'ASSOCIATED_BUSIF' with value 's_axi_control'.
+# set map [ipx::add_memory_map s_axi_control $core]
+# set block [ipx::add_address_block registers $map]
+# set_property range 65536 $block
+# set_property width 32 $block
+# set reg [ipx::add_register core_id $block]
+# set_property address_offset 0 $reg
+# set_property size 32 $reg
+# set_property access read-only $reg
+# foreach {name offset bus} {
+#     ddr_addr 0x108 m_axi_main
+#     mvm_activation_addr 0x208 m_axi_mvm
+#     vec_a_addr 0x308 m_axi_vec
+#     attn_q_addr 0x408 m_axi_attn
+# } {
+#     set ptr [ipx::add_register $name $block]
+#     set_property address_offset $offset $ptr
+#     set_property size 64 $ptr
+#     set_property access read-write $ptr
+#     set association [ipx::add_register_parameter ASSOCIATED_BUSIF $ptr]
+#     set_property value $bus $association
+# }
+# set_property slave_memory_map_ref s_axi_control [ipx::get_bus_interfaces s_axi_control -of_objects $core]
+# ipx::create_xgui_files $core
+# ipx::update_checksums $core
+# ipx::check_integrity -kernel $core
+WARNING: [IP_Flow 19-11888] Component Definition 'bitnet.local:rtl:bitnet_xrt:1.0 (bitnet_xrt_v1_0)': IP description "bitnet_xrt_v1_0" is not meaningful: same as name or display name
+WARNING: [IP_Flow 19-11770] Clock interface 'ap_clk' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+# ipx::save_core $core
+# package_xo -xo_path [file join $work bitnet_xrt.xo] -kernel_name bitnet_xrt -ip_directory $ip -ctrl_protocol user_managed
+WARNING: [Vivado 12-4404] The CPU emulation flow in v++ is only supported when using a packaged XO file that contains C-model files, none were found.
+WARNING: [IP_Flow 19-11888] Component Definition 'bitnet.local:rtl:bitnet_xrt:1.0 (bitnet_xrt_v1_0)': IP description "bitnet_xrt_v1_0" is not meaningful: same as name or display name
+WARNING: [IP_Flow 19-11770] Clock interface 'ap_clk' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 16:48:04 2026...

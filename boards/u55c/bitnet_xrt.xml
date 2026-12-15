@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root versionMajor="1" versionMinor="9">
+  <kernel name="bitnet_xrt" language="ip" vlnv="bitnet.local:rtl:bitnet_xrt:1.0" attributes="" preferredWorkGroupSizeMultiple="0" workGroupSize="1" hwControlProtocol="user_managed">
+    <ports>
+      <port name="s_axi_control" mode="slave" range="0x10000" dataWidth="32" portType="addressable" base="0x0"/>
+      <port name="m_axi_attn" mode="master" range="0xFFFFFFFF" dataWidth="128" portType="addressable" base="0x0"/>
+      <port name="m_axi_main" mode="master" range="0xFFFFFFFF" dataWidth="128" portType="addressable" base="0x0"/>
+      <port name="m_axi_mvm" mode="master" range="0xFFFFFFFF" dataWidth="128" portType="addressable" base="0x0"/>
+      <port name="m_axi_vec" mode="master" range="0xFFFFFFFF" dataWidth="128" portType="addressable" base="0x0"/>
+    </ports>
+    <args>
+      <arg name="ddr_addr" addressQualifier="1" id="0" port="m_axi_main" size="0x8" offset="0x108" hostOffset="0x0" hostSize="0x8" type="void*"/>
+      <arg name="mvm_activation_addr" addressQualifier="1" id="1" port="m_axi_mvm" size="0x8" offset="0x208" hostOffset="0x0" hostSize="0x8" type="void*"/>
+      <arg name="vec_a_addr" addressQualifier="1" id="2" port="m_axi_vec" size="0x8" offset="0x308" hostOffset="0x0" hostSize="0x8" type="void*"/>
+      <arg name="attn_q_addr" addressQualifier="1" id="3" port="m_axi_attn" size="0x8" offset="0x408" hostOffset="0x0" hostSize="0x8" type="void*"/>
+    </args>
+  </kernel>
+</root>

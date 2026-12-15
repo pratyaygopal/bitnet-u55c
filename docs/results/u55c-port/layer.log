@@ -1,0 +1,366 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bitnet_board_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bitnet_model_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bitnet_layer_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/kv_cache_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module kv_cache_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/multihead_attention_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module multihead_attention_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/layer_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module layer_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bitnet_float_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bitnet_fp32_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/fp32_divide.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_divide
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/fp32_sqrt.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_sqrt
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/fp32_cascade_sum.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_cascade_sum
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_vector_core.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_vector_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bitnet_rope_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/rope_coefficients.sv" into library work
+INFO: [VRFC 10-311] analyzing module rope_coefficients
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_rope_pair.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_rope_pair
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/rope_head_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module rope_head_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/axi_read_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_read_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/axi_write_stream.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_write_stream
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/vector_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module vector_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/fp32_fma.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_fma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/fp32_exp_negative.sv" into library work
+INFO: [VRFC 10-311] analyzing module fp32_exp_negative
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_attention_score.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_attention_score
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_qk_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_qk_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/softmax_row_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module softmax_row_engine
+INFO: [VRFC 10-311] analyzing module softmax_exponential_buffer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_probability_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_probability_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_weighted_v.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_weighted_v
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_head_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_head_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_quant_params.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_params
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_quant_element.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quant_element
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_quantizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_quantizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_mul.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_mul
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_projection_scale.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_projection_scale
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/ternary_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/ternary_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module ternary_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/matvec_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/tests/axi_test_memory.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_test_memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/radix3_decode.sv" into library work
+INFO: [VRFC 10-311] analyzing module radix3_decode
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/radix3_matvec.sv" into library work
+INFO: [VRFC 10-311] analyzing module radix3_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_group_qk.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_qk
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_group_v.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_v
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_group_head.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_head
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/attention_group_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module attention_group_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/quantized_activation_fanout.sv" into library work
+INFO: [VRFC 10-311] analyzing module quantized_activation_fanout
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bf16_shared_quantizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module bf16_shared_quantizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/matvec_partition_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_partition_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/matvec_parallel_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module matvec_parallel_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/tests/axi_multiport_test_memory.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_multiport_test_memory
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/ddr_test_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module ddr_test_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/embedding_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module embedding_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/decoder_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module decoder_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/decoder_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module decoder_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/lm_head_round.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_round
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/lm_head_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/lm_head_stream_dot.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_stream_dot
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/lm_head_engine.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/lm_head_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/lm_head_partition_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_partition_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/lm_head_parallel_dma.sv" into library work
+INFO: [VRFC 10-311] analyzing module lm_head_parallel_dma
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/generation_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module generation_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/axi_bandwidth_monitor.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_bandwidth_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bitnet_control.sv" into library work
+INFO: [VRFC 10-311] analyzing module bitnet_control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/u55c_address_map.sv" into library work
+INFO: [VRFC 10-311] analyzing module u55c_address_map
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/rtl/bitnet_u55c.sv" into library work
+INFO: [VRFC 10-311] analyzing module bitnet_u55c
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/poiku/fpga_bitnet_u55c/build/layer_control_dma_sim-group2-mvm4-shared-u55c/layer_control_dma_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module layer_control_dma_tb
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/2026.1/Vivado/bin/unwrapped/lnx64.o/xelab layer_control_dma_tb -generic_top GROUP_HEADS=2 -generic_top MVM_PORTS=4 -generic_top SHARED_QUANT=1 -s layer_sim --timescale 1ns/1ps 
+Multi-threading is on. Using 14 slave threads.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:
+    LIBRARY_PATH
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.bitnet_board_pkg
+Compiling package work.bitnet_model_pkg
+Compiling package work.bitnet_layer_pkg
+Compiling package work.bitnet_float_pkg
+Compiling package work.bitnet_fp32_pkg
+Compiling package work.bitnet_rope_pkg
+Compiling module work.u55c_address_map
+Compiling module work.axi_bandwidth_monitor
+Compiling module work.lm_head_partition_controller(POR...
+Compiling module work.lm_head_round
+Compiling module work.lm_head_stream_dot
+Compiling module work.lm_head_engine
+Compiling module work.axi_read_stream(BURST_BEATS=64)
+Compiling module work.axi_write_stream_default
+Compiling module work.lm_head_dma
+Compiling module work.lm_head_parallel_dma(PORTS=4)
+Compiling module work.axi_read_stream_default
+Compiling module work.ddr_test_engine
+Compiling module work.bf16_quant_params
+Compiling module work.bf16_quant_element
+Compiling module work.bf16_quantizer_default
+Compiling module work.quantized_activation_fanout
+Compiling module work.bf16_shared_quantizer
+Compiling module work.matvec_partition_controller(PORT...
+Compiling module work.bf16_mul
+Compiling module work.bf16_projection_scale
+Compiling module work.radix3_decode
+Compiling module work.ternary_dot(LANES=128,ACT_W=16)
+Compiling module work.radix3_matvec_default
+Compiling module work.matvec_dma(RADIX3=1,EXTERNAL_QUA...
+Compiling module work.matvec_parallel_dma(PORTS=4,SHAR...
+Compiling module work.attention_qk_engine
+Compiling module work.attention_group_qk_default
+Compiling module work.fp32_fma
+Compiling module work.fp32_exp_negative
+Compiling module work.fp32_divide
+Compiling module work.softmax_exponential_buffer
+Compiling module work.softmax_row_engine_default
+Compiling module work.attention_weighted_v
+Compiling module work.attention_group_v_default
+Compiling module work.attention_group_head_default
+Compiling module work.attention_group_dma_default
+Compiling module work.fp32_cascade_sum
+Compiling module work.fp32_sqrt
+Compiling module work.bf16_vector_core_default
+Compiling module work.rope_coefficients
+Compiling module work.bf16_rope_pair
+Compiling module work.rope_head_engine
+Compiling module work.vector_dma
+Compiling module work.generation_controller_default
+Compiling module work.decoder_controller_default
+Compiling module work.embedding_controller_default
+Compiling module work.kv_cache_controller_default
+Compiling module work.multihead_attention_controller(G...
+Compiling module work.layer_controller(GROUP_HEADS=2)
+Compiling module work.decoder_engine(GROUP_HEADS=2)
+Compiling module work.ternary_dot_default
+Compiling module work.bitnet_control(GROUP_HEADS=2,MVM...
+Compiling module work.bitnet_u55c
+Compiling module work.axi_multiport_test_memory(RANGE_...
+Compiling module work.layer_control_dma_tb(GROUP_HEADS...
+Built simulation snapshot layer_sim
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Wed Dec  2 23:53:50 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/layer_sim/xsim_script.tcl
+# xsim {layer_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+LAYER: command=1 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=7741
+MATCH: token=0 stage=1 BF16 elements=2560 cycles=40994
+MATCH: token=0 stage=2 BF16 elements=640 cycles=51623
+MATCH: token=0 stage=3 BF16 elements=640 cycles=62185
+MATCH: token=0 stage=4 BF16 elements=2560 cycles=65394
+MATCH: token=0 stage=5 BF16 elements=640 cycles=66034
+MATCH: token=0 stage=6 BF16 elements=2560 cycles=86902
+MATCH: token=0 stage=7 BF16 elements=2560 cycles=94688
+MATCH: token=0 stage=8 BF16 elements=2560 cycles=127619
+MATCH: token=0 stage=9 BF16 elements=2560 cycles=131327
+MATCH: token=0 stage=10 BF16 elements=2560 cycles=139082
+MATCH: token=0 stage=11 BF16 elements=6912 cycles=222803
+MATCH: token=0 stage=12 BF16 elements=6912 cycles=306608
+MATCH: token=0 stage=13 BF16 elements=6912 cycles=315507
+MATCH: token=0 stage=14 BF16 elements=6912 cycles=325306
+MATCH: token=0 stage=15 BF16 elements=6912 cycles=345257
+MATCH: token=0 stage=16 BF16 elements=2560 cycles=434897
+MATCH: token=0 stage=17 BF16 elements=2560 cycles=438606
+LAYER: command=2 error=0 stages=18 cycles=438607 reads=881420 writes=7920
+MATCH: token=1 stage=0 BF16 elements=2560 cycles=7773
+MATCH: token=1 stage=1 BF16 elements=2560 cycles=40711
+MATCH: token=1 stage=2 BF16 elements=640 cycles=51420
+MATCH: token=1 stage=3 BF16 elements=640 cycles=62079
+MATCH: token=1 stage=4 BF16 elements=2560 cycles=71558
+MATCH: token=1 stage=5 BF16 elements=640 cycles=72221
+MATCH: token=1 stage=6 BF16 elements=2560 cycles=97811
+MATCH: token=1 stage=7 BF16 elements=2560 cycles=105616
+MATCH: token=1 stage=8 BF16 elements=2560 cycles=138658
+MATCH: token=1 stage=9 BF16 elements=2560 cycles=142269
+MATCH: token=1 stage=10 BF16 elements=2560 cycles=150031
+MATCH: token=1 stage=11 BF16 elements=6912 cycles=234001
+MATCH: token=1 stage=12 BF16 elements=6912 cycles=317834
+MATCH: token=1 stage=13 BF16 elements=6912 cycles=326808
+MATCH: token=1 stage=14 BF16 elements=6912 cycles=336682
+MATCH: token=1 stage=15 BF16 elements=6912 cycles=356526
+MATCH: token=1 stage=16 BF16 elements=2560 cycles=445870
+MATCH: token=1 stage=17 BF16 elements=2560 cycles=449582
+LAYER: command=3 error=0 stages=18 cycles=449583 reads=881740 writes=7920
+MATCH: token=2 stage=0 BF16 elements=2560 cycles=7775
+MATCH: token=2 stage=1 BF16 elements=2560 cycles=40768
+MATCH: token=2 stage=2 BF16 elements=640 cycles=51429
+MATCH: token=2 stage=3 BF16 elements=640 cycles=61972
+MATCH: token=2 stage=4 BF16 elements=2560 cycles=71493
+MATCH: token=2 stage=5 BF16 elements=640 cycles=72173
+MATCH: token=2 stage=6 BF16 elements=2560 cycles=101837
+MATCH: token=2 stage=7 BF16 elements=2560 cycles=109664
+MATCH: token=2 stage=8 BF16 elements=2560 cycles=142696
+MATCH: token=2 stage=9 BF16 elements=2560 cycles=146347
+MATCH: token=2 stage=10 BF16 elements=2560 cycles=154164
+MATCH: token=2 stage=11 BF16 elements=6912 cycles=238028
+MATCH: token=2 stage=12 BF16 elements=6912 cycles=321991
+MATCH: token=2 stage=13 BF16 elements=6912 cycles=330940
+MATCH: token=2 stage=14 BF16 elements=6912 cycles=340834
+MATCH: token=2 stage=15 BF16 elements=6912 cycles=360809
+MATCH: token=2 stage=16 BF16 elements=2560 cycles=450458
+MATCH: token=2 stage=17 BF16 elements=2560 cycles=454139
+LAYER: command=4 error=0 stages=18 cycles=454140 reads=882060 writes=7920
+MATCH: token=3 stage=0 BF16 elements=2560 cycles=7758
+MATCH: token=3 stage=1 BF16 elements=2560 cycles=40904
+MATCH: token=3 stage=2 BF16 elements=640 cycles=51544
+MATCH: token=3 stage=3 BF16 elements=640 cycles=62158
+MATCH: token=3 stage=4 BF16 elements=2560 cycles=71644
+MATCH: token=3 stage=5 BF16 elements=640 cycles=72330
+MATCH: token=3 stage=6 BF16 elements=2560 cycles=104176
+MATCH: token=3 stage=7 BF16 elements=2560 cycles=111942
+MATCH: token=3 stage=8 BF16 elements=2560 cycles=144842
+MATCH: token=3 stage=9 BF16 elements=2560 cycles=148503
+MATCH: token=3 stage=10 BF16 elements=2560 cycles=156264
+MATCH: token=3 stage=11 BF16 elements=6912 cycles=240565
+MATCH: token=3 stage=12 BF16 elements=6912 cycles=324734
+MATCH: token=3 stage=13 BF16 elements=6912 cycles=333750
+MATCH: token=3 stage=14 BF16 elements=6912 cycles=343589
+MATCH: token=3 stage=15 BF16 elements=6912 cycles=363521
+MATCH: token=3 stage=16 BF16 elements=2560 cycles=452881
+MATCH: token=3 stage=17 BF16 elements=2560 cycles=456507
+LAYER: command=5 error=0 stages=18 cycles=456508 reads=882380 writes=7920
+MATCH: token=4 stage=0 BF16 elements=2560 cycles=7828
+MATCH: token=4 stage=1 BF16 elements=2560 cycles=41019
+MATCH: token=4 stage=2 BF16 elements=640 cycles=51634
+MATCH: token=4 stage=3 BF16 elements=640 cycles=62255
+MATCH: token=4 stage=4 BF16 elements=2560 cycles=71720
+MATCH: token=4 stage=5 BF16 elements=640 cycles=72331
+MATCH: token=4 stage=6 BF16 elements=2560 cycles=108874
+MATCH: token=4 stage=7 BF16 elements=2560 cycles=116624
+MATCH: token=4 stage=8 BF16 elements=2560 cycles=149821
+MATCH: token=4 stage=9 BF16 elements=2560 cycles=153460
+MATCH: token=4 stage=10 BF16 elements=2560 cycles=161227
+MATCH: token=4 stage=11 BF16 elements=6912 cycles=245063
+MATCH: token=4 stage=12 BF16 elements=6912 cycles=329125
+MATCH: token=4 stage=13 BF16 elements=6912 cycles=338106
+MATCH: token=4 stage=14 BF16 elements=6912 cycles=347893
+MATCH: token=4 stage=15 BF16 elements=6912 cycles=367806
+MATCH: token=4 stage=16 BF16 elements=2560 cycles=457333
+MATCH: token=4 stage=17 BF16 elements=2560 cycles=461006
+LAYER: command=6 error=0 stages=18 cycles=461007 reads=882700 writes=7920
+LAYER: command=7 error=2 stages=0 cycles=2 reads=0 writes=0
+LAYER: command=8 error=2 stages=0 cycles=2 reads=0 writes=0
+LAYER: command=9 error=1 stages=0 cycles=2 reads=0 writes=0
+LAYER: command=10 error=0 stages=0 cycles=8 reads=0 writes=0
+LAYER: command=11 error=4 stages=0 cycles=7771 reads=640 writes=320
+LAYER: command=12 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=13 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=7793
+LAYER: command=14 error=8 stages=1 cycles=10827 reads=964 writes=320
+LAYER: command=15 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=16 error=0 stages=0 cycles=8 reads=0 writes=0
+MATCH: token=0 stage=0 BF16 elements=2560 cycles=7804
+MATCH: token=0 stage=1 BF16 elements=2560 cycles=40821
+MATCH: token=0 stage=2 BF16 elements=640 cycles=51472
+MATCH: token=0 stage=3 BF16 elements=640 cycles=62070
+MATCH: token=0 stage=4 BF16 elements=2560 cycles=65266
+MATCH: token=0 stage=5 BF16 elements=640 cycles=65931
+MATCH: token=0 stage=6 BF16 elements=2560 cycles=86862
+MATCH: token=0 stage=7 BF16 elements=2560 cycles=94636
+MATCH: token=0 stage=8 BF16 elements=2560 cycles=127555
+MATCH: token=0 stage=9 BF16 elements=2560 cycles=131224
+MATCH: token=0 stage=10 BF16 elements=2560 cycles=139019
+MATCH: token=0 stage=11 BF16 elements=6912 cycles=222808
+MATCH: token=0 stage=12 BF16 elements=6912 cycles=306531
+MATCH: token=0 stage=13 BF16 elements=6912 cycles=315540
+MATCH: token=0 stage=14 BF16 elements=6912 cycles=325354
+MATCH: token=0 stage=15 BF16 elements=6912 cycles=345274
+MATCH: token=0 stage=16 BF16 elements=2560 cycles=434661
+MATCH: token=0 stage=17 BF16 elements=2560 cycles=438291
+LAYER: command=17 error=0 stages=18 cycles=438292 reads=881420 writes=7920
+MATCH: token=1 stage=0 BF16 elements=2560 cycles=7757
+MATCH: token=1 stage=1 BF16 elements=2560 cycles=40781
+MATCH: token=1 stage=2 BF16 elements=640 cycles=51466
+MATCH: token=1 stage=3 BF16 elements=640 cycles=61992
+MATCH: token=1 stage=4 BF16 elements=2560 cycles=71500
+MATCH: token=1 stage=5 BF16 elements=640 cycles=72149
+MATCH: token=1 stage=6 BF16 elements=2560 cycles=97676
+MATCH: token=1 stage=7 BF16 elements=2560 cycles=105439
+MATCH: token=1 stage=8 BF16 elements=2560 cycles=138607
+MATCH: token=1 stage=9 BF16 elements=2560 cycles=142264
+MATCH: token=1 stage=10 BF16 elements=2560 cycles=150040
+MATCH: token=1 stage=11 BF16 elements=6912 cycles=233962
+MATCH: token=1 stage=12 BF16 elements=6912 cycles=317765
+MATCH: token=1 stage=13 BF16 elements=6912 cycles=326806
+MATCH: token=1 stage=14 BF16 elements=6912 cycles=336645
+MATCH: token=1 stage=15 BF16 elements=6912 cycles=356506
+MATCH: token=1 stage=16 BF16 elements=2560 cycles=446428
+LAYER: command=18 error=4 stages=17 cycles=450075 reads=881740 writes=7920
+LAYER: command=19 error=32 stages=0 cycles=0 reads=0 writes=0
+LAYER: command=20 error=0 stages=0 cycles=8 reads=0 writes=0
+VERIFIED: 126 stages / 434560 BF16 intermediate elements
+PASS: 20 layer commands, real resident weights/scales, full intermediate comparisons, cache, aliases, AXI-Lite ownership/IRQs and AXI faults
+$finish called at time : 31821340 ns : File "/home/poiku/fpga_bitnet_u55c/build/layer_control_dma_sim-group2-mvm4-shared-u55c/layer_control_dma_tb.sv" Line 660
+run: Time (s): cpu = 00:00:00.08 ; elapsed = 00:07:28 . Memory (MB): peak = 1417.668 ; gain = 0.000 ; free physical = 6483 ; free virtual = 36250
+exit
+INFO: xsimkernel Simulation Memory Usage: 427212 KB (Peak: 492748 KB), Simulation CPU Usage: 449090 ms
+INFO: [Common 17-206] Exiting xsim at Thu Dec  3 00:01:21 2026...

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "cases": 134134,
+  "sources": {
+    "build/u55c_quant_netlist/quant_funcsim.v": "5f36642eade6e3d7a3919f165dc917843c8ef6e2c9c41fe8d91db262e2f3ed86",
+    "build/u55c_quant_netlist/bf16_quant_tb.sv": "fb8ceadb87e8bd5a57be48c1de2c0dbbd3f6ea28c2716d982f8b790cd65fb88e",
+    "build/u55c_quant_netlist/quant_vectors.hex": "a4cd518808e7696e2a3b15e04cedee80e1f77af42b6fc9b199c5b539701edb91",
+    "tools/sim_u55c_quant_netlist.py": "b3881d9d81f4ebcd5ecb965a1e90113329b2eff736a1bf11871e4a7e63f11f80"
+  },
+  "reference_elements": 111360,
+  "scope": "U55C synthesized quantizer functional netlist; initialized ROM contents, signed quantization, stalls, reset, invalid operands"
+}

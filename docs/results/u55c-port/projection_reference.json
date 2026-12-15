@@ -1,0 +1,932 @@
+{
+  "torch": "2.8.0+cpu",
+  "layer": 0,
+  "tokens": [
+    128000,
+    9906,
+    11,
+    1917,
+    0
+  ],
+  "compiled_quantization": false,
+  "vectors_sha256": "a9f474b19600bad69ef91723b60dc11d526c261c1fba7f2f480aac56513e0c68",
+  "reference_revision": "096f25ae1f501a084d8ff2dcaf25fbc2bd60eba4",
+  "checkpoint_sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b",
+  "projections": [
+    {
+      "projection": "self_attn.q_proj",
+      "token": 0,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 750,
+        "max_abs": 0.015625,
+        "rmse": 0.0015664171609906501,
+        "relative_l2": 0.0019111057041551732
+      }
+    },
+    {
+      "projection": "self_attn.q_proj",
+      "token": 1,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 762,
+        "max_abs": 0.03125,
+        "rmse": 0.0023816723594273143,
+        "relative_l2": 0.0020114675171335715
+      }
+    },
+    {
+      "projection": "self_attn.q_proj",
+      "token": 2,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 860,
+        "max_abs": 0.03125,
+        "rmse": 0.003138769245199629,
+        "relative_l2": 0.0025244038001941685
+      }
+    },
+    {
+      "projection": "self_attn.q_proj",
+      "token": 3,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 658,
+        "max_abs": 0.03125,
+        "rmse": 0.0020227714591234294,
+        "relative_l2": 0.0016101022709177324
+      }
+    },
+    {
+      "projection": "self_attn.q_proj",
+      "token": 4,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 804,
+        "max_abs": 0.015625,
+        "rmse": 0.002100748024211407,
+        "relative_l2": 0.0018121953091332175
+      }
+    },
+    {
+      "projection": "self_attn.k_proj",
+      "token": 0,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 159,
+        "max_abs": 0.03125,
+        "rmse": 0.0033084841015334158,
+        "relative_l2": 0.0011929415260017308
+      }
+    },
+    {
+      "projection": "self_attn.k_proj",
+      "token": 1,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 178,
+        "max_abs": 0.03125,
+        "rmse": 0.0042403218031031335,
+        "relative_l2": 0.0016930682578063163
+      }
+    },
+    {
+      "projection": "self_attn.k_proj",
+      "token": 2,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 152,
+        "max_abs": 0.03125,
+        "rmse": 0.005081078239150253,
+        "relative_l2": 0.001845020945398208
+      }
+    },
+    {
+      "projection": "self_attn.k_proj",
+      "token": 3,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 139,
+        "max_abs": 0.0625,
+        "rmse": 0.005122329267396137,
+        "relative_l2": 0.0018173144842469698
+      }
+    },
+    {
+      "projection": "self_attn.k_proj",
+      "token": 4,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 135,
+        "max_abs": 0.03125,
+        "rmse": 0.0037187832161678144,
+        "relative_l2": 0.0014414318665554558
+      }
+    },
+    {
+      "projection": "self_attn.v_proj",
+      "token": 0,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 271,
+        "max_abs": 0.03125,
+        "rmse": 0.002666149542684271,
+        "relative_l2": 0.0006356152391864219
+      }
+    },
+    {
+      "projection": "self_attn.v_proj",
+      "token": 1,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 176,
+        "max_abs": 0.125,
+        "rmse": 0.008607596045178124,
+        "relative_l2": 0.0018166507350219567
+      }
+    },
+    {
+      "projection": "self_attn.v_proj",
+      "token": 2,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 180,
+        "max_abs": 0.0625,
+        "rmse": 0.005752299028232492,
+        "relative_l2": 0.0010506041331642501
+      }
+    },
+    {
+      "projection": "self_attn.v_proj",
+      "token": 3,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 164,
+        "max_abs": 0.0625,
+        "rmse": 0.0051512398410261066,
+        "relative_l2": 0.0009795960774631647
+      }
+    },
+    {
+      "projection": "self_attn.v_proj",
+      "token": 4,
+      "shift": -18,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 640,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 640,
+        "bit_mismatches": 200,
+        "max_abs": 0.0625,
+        "rmse": 0.0058592597632202495,
+        "relative_l2": 0.001347621606884726
+      }
+    },
+    {
+      "projection": "self_attn.o_proj",
+      "token": 0,
+      "shift": -19,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 736,
+        "max_abs": 0.0078125,
+        "rmse": 0.0006102850157332677,
+        "relative_l2": 0.0016025892596510118
+      }
+    },
+    {
+      "projection": "self_attn.o_proj",
+      "token": 1,
+      "shift": -19,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 778,
+        "max_abs": 0.0078125,
+        "rmse": 0.0006302019869026183,
+        "relative_l2": 0.0017882190368975696
+      }
+    },
+    {
+      "projection": "self_attn.o_proj",
+      "token": 2,
+      "shift": -19,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 689,
+        "max_abs": 0.0078125,
+        "rmse": 0.0009600076092320628,
+        "relative_l2": 0.0015372161842773394
+      }
+    },
+    {
+      "projection": "self_attn.o_proj",
+      "token": 3,
+      "shift": -19,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 724,
+        "max_abs": 0.0078125,
+        "rmse": 0.0008094232879061741,
+        "relative_l2": 0.0015460364968219642
+      }
+    },
+    {
+      "projection": "self_attn.o_proj",
+      "token": 4,
+      "shift": -19,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 714,
+        "max_abs": 0.0078125,
+        "rmse": 0.0009626698877401367,
+        "relative_l2": 0.0017227208815536956
+      }
+    },
+    {
+      "projection": "mlp.gate_proj",
+      "token": 0,
+      "shift": -10,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 2440,
+        "max_abs": 2.0,
+        "rmse": 0.20807660025622823,
+        "relative_l2": 0.0028029535985744105
+      }
+    },
+    {
+      "projection": "mlp.gate_proj",
+      "token": 1,
+      "shift": -12,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 1773,
+        "max_abs": 4.0,
+        "rmse": 0.2647839025771596,
+        "relative_l2": 0.002134226168971518
+      }
+    },
+    {
+      "projection": "mlp.gate_proj",
+      "token": 2,
+      "shift": -12,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 1635,
+        "max_abs": 4.0,
+        "rmse": 0.3032679855268743,
+        "relative_l2": 0.0019021834224433399
+      }
+    },
+    {
+      "projection": "mlp.gate_proj",
+      "token": 3,
+      "shift": -12,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 1668,
+        "max_abs": 2.0,
+        "rmse": 0.278195428190456,
+        "relative_l2": 0.002027634007513886
+      }
+    },
+    {
+      "projection": "mlp.gate_proj",
+      "token": 4,
+      "shift": -12,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 1909,
+        "max_abs": 4.0,
+        "rmse": 0.2634585199740496,
+        "relative_l2": 0.002001434213088434
+      }
+    },
+    {
+      "projection": "mlp.up_proj",
+      "token": 0,
+      "shift": -10,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 2663,
+        "max_abs": 2.0,
+        "rmse": 0.20832999576210626,
+        "relative_l2": 0.00257959691605797
+      }
+    },
+    {
+      "projection": "mlp.up_proj",
+      "token": 1,
+      "shift": -12,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 2473,
+        "max_abs": 2.0,
+        "rmse": 0.24629887249563234,
+        "relative_l2": 0.0024193852873996293
+      }
+    },
+    {
+      "projection": "mlp.up_proj",
+      "token": 2,
+      "shift": -12,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 2802,
+        "max_abs": 4.0,
+        "rmse": 0.245465616674214,
+        "relative_l2": 0.002191358512726051
+      }
+    },
+    {
+      "projection": "mlp.up_proj",
+      "token": 3,
+      "shift": -12,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 2511,
+        "max_abs": 4.0,
+        "rmse": 0.24279080552625587,
+        "relative_l2": 0.002282568931245738
+      }
+    },
+    {
+      "projection": "mlp.up_proj",
+      "token": 4,
+      "shift": -12,
+      "quantization": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 6912,
+        "bit_mismatches": 2547,
+        "max_abs": 4.0,
+        "rmse": 0.22601538829043358,
+        "relative_l2": 0.0020376768669892417
+      }
+    },
+    {
+      "projection": "mlp.down_proj",
+      "token": 0,
+      "shift": -11,
+      "quantization": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 522,
+        "max_abs": 0.25,
+        "rmse": 0.03576096713713412,
+        "relative_l2": 0.0015844108376419164
+      }
+    },
+    {
+      "projection": "mlp.down_proj",
+      "token": 1,
+      "shift": -11,
+      "quantization": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 925,
+        "max_abs": 2.0,
+        "rmse": 0.17068525041797,
+        "relative_l2": 0.002154864791877176
+      }
+    },
+    {
+      "projection": "mlp.down_proj",
+      "token": 2,
+      "shift": -15,
+      "quantization": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 1120,
+        "max_abs": 0.25,
+        "rmse": 0.015061025427266879,
+        "relative_l2": 0.002383287611797418
+      }
+    },
+    {
+      "projection": "mlp.down_proj",
+      "token": 3,
+      "shift": -12,
+      "quantization": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 805,
+        "max_abs": 1.0,
+        "rmse": 0.09567402563306383,
+        "relative_l2": 0.0020115889551230543
+      }
+    },
+    {
+      "projection": "mlp.down_proj",
+      "token": 4,
+      "shift": -14,
+      "quantization": {
+        "elements": 6912,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "shared_exponent": {
+        "elements": 2560,
+        "bit_mismatches": 0,
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_l2": 0.0
+      },
+      "int8_late_scale": {
+        "elements": 2560,
+        "bit_mismatches": 847,
+        "max_abs": 0.5,
+        "rmse": 0.023251944541779368,
+        "relative_l2": 0.0021812210536558863
+      }
+    }
+  ],
+  "shared_exponent_mismatches": 0,
+  "naive_int8_mismatches": 35869,
+  "quantization_mismatches": 0,
+  "errors": [],
+  "passed": true
+}

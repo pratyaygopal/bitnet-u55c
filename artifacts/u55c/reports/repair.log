@@ -1,0 +1,30 @@
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Mon Dec 14 17:01:47 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source repair.tcl
+# set ip [file normalize [lindex [glob ip_repo/*] 0]]
+# ipx::open_core /home/pratyay2/fpga_bitnet_u55c/build/u55c-release.w8FNYu/hw-link-retry/metadata/ip_repo/bitnet_local_rtl_bitnet_xrt_1_0/component.xml
+# set core [ipx::current_core]
+# set map [ipx::get_memory_maps s_axi_control -of_objects $core]
+# ipx::remove_address_block reg0 $map
+# set_property usage register [ipx::get_address_blocks registers -of_objects $map]
+# ipx::update_checksums $core
+# ipx::check_integrity -kernel $core
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/software/xilinx-2025.1/2025.1/Vivado/data/ip'.
+WARNING: [IP_Flow 19-11888] Component Definition 'bitnet.local:rtl:bitnet_xrt:1.0 (bitnet_xrt_v1_0)': IP description "bitnet_xrt_v1_0" is not meaningful: same as name or display name
+WARNING: [IP_Flow 19-11770] Clock interface 'ap_clk' has no FREQ_HZ parameter.
+INFO: [IP_Flow 19-2181] Payment is not required for this core.
+WARNING: [IP_Flow 19-2187] The Product Guide file is missing.
+INFO: [Ipptcl 7-1486] check_integrity: Integrity check passed.
+# ipx::save_core $core
+# package_xo -xo_path bitnet_xrt.xo -kernel_name bitnet_xrt -ip_directory $ip -kernel_xml kernel.xml
+WARNING: [Vivado 12-4404] The CPU emulation flow in v++ is only supported when using a packaged XO file that contains C-model files, none were found.
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 17:02:06 2026...

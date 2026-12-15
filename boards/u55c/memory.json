@@ -1,0 +1,9 @@
+{
+  "part": "xcu55c-fsvh2892-2L-e",
+  "pl_clock_hz": 200000000,
+  "ddr_base": 34359738368,
+  "ddr_bytes": 2147483648,
+  "hbm_base": 0,
+  "control_base": 0,
+  "control_bytes": 65536
+}

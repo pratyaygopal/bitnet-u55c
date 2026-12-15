@@ -1,0 +1,20 @@
+xsim failed: 
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Wed Dec  2 23:06:54 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/quant_netlist_sim/xsim_script.tcl
+# xsim {quant_netlist_sim} -testplusarg CASES=134134 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Fatal: Quantizer mismatch case 1 input=0804b41c96036e0 got=0000000550000 expected=0000000553840
+Time: 395 ns  Iteration: 0  Process: /bf16_quant_tb/Always35_1591  Scope: bf16_quant_tb  File: /home/poiku/fpga_bitnet_u55c/build/u55c_quant_netlist/bf16_quant_tb.sv Line: 46
+$finish called at time : 395 ns
+exit
+INFO: xsimkernel Simulation Memory Usage: 165984 KB (Peak: 214612 KB), Simulation CPU Usage: 690 ms
+INFO: [Common 17-206] Exiting xsim at Wed Dec  2 23:06:56 2026...
+
